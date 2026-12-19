@@ -1,0 +1,8 @@
+*.key
+*.pem
+id_*
+.env
+*.ovpn
+*.pcap*
+*.log
+*.iso
